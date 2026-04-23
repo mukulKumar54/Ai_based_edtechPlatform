@@ -2,6 +2,8 @@
 
 A robust digital transformation education platform where users can purchase courses, study free courses, take quizzes, practice skills, and more.
 
+🌐 **Live Demo:** [https://dx-ed.vercel.app/](https://dx-ed.vercel.app/)
+
 ## Tech Stack
 
 ### Frontend
